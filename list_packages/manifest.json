@@ -1,0 +1,6 @@
+{
+  "name": "list_packages",
+  "description": "List every package Ship24 is currently tracking, newest first, with its status, courier codes, latest event and estimated delivery date. Ship24 drops delivered and inactive packages from this list on its own. Free: does not use the monthly shipment quota.",
+  "entrypoint": "run.py",
+  "parameters": {}
+}

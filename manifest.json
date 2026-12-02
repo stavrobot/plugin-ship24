@@ -1,0 +1,12 @@
+{
+  "name": "ship24",
+  "description": "A plugin for the package tracking service Ship24.",
+  "summary": "Track packages via Ship24",
+  "config": {
+    "api_key": {
+      "required": true,
+      "type": "secret",
+      "description": "Ship24 API key. Create an account at https://dashboard.ship24.com, subscribe to a plan, then copy a key from https://dashboard.ship24.com/integrations/api-keys"
+    }
+  }
+}

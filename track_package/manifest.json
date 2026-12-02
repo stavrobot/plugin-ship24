@@ -1,0 +1,17 @@
+{
+  "name": "track_package",
+  "description": "Look up the current tracking status of a package from its tracking number. Each NEW tracking number, meaning one Ship24 has no tracker for yet, uses 1 of the account's monthly shipment quota (10 on the free plan), so do not look up numbers speculatively. Re-checking a number that is already tracked is free. Pass courier when the user names the carrier up front, or later to correct a wrong detection; Ship24 only accepts a courier change before it has found the shipment, and changing the courier costs no quota.",
+  "entrypoint": "run.py",
+  "parameters": {
+    "tracking_number": {
+      "type": "string",
+      "description": "The tracking number to look up.",
+      "required": true
+    },
+    "courier": {
+      "type": "string",
+      "description": "Optional. A Ship24 courier code (for example \"us-post\") or a courier name (for example \"USPS\"). Pass it when the user names the carrier up front, so Ship24 is told to track with that courier from the first lookup, or when Ship24 detected the wrong courier for a number it already tracks. It is resolved against Ship24's courier list before anything is created, and a name that does not match exactly one courier fails with candidates to choose from.",
+      "required": false
+    }
+  }
+}
